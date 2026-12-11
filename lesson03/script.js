@@ -18,3 +18,11 @@ dogRequest.onload = function(){
     console.log(dogRequest.responseText);
 }
 dogRequest.send();
+
+//exot tepclkrelok;dslgk[oewrgl[wg
+/*
+1. let xhr = new XMLHttpRequest();
+2. xhr.send();
+3. error
+4. it s a property cus methods usually have the parenthesis
+*/
