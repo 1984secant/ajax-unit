@@ -1,0 +1,33 @@
+{
+    "teamName" : "TNC",
+    "sport" : "volleyball",
+    "coach": 
+    {
+        "name" : "Ghost",
+        "yearsCoaching" : 10
+    },
+    "players" : 
+    [
+        {
+            "name": "Cod",
+            "number" : 41,
+            "position" : "setter"
+        },
+        {
+            "name": "Vours",
+            "number" : 17,
+            "position" :"middle blocker"
+        },
+        {
+            "name": "Formy",
+            "number" : 28,
+            "position" : "outside hitter"
+        },
+        {
+            "name": "Skep",
+            "number" : 82,
+            "position" :"libero"
+        }
+
+    ]
+}
