@@ -1,0 +1,26 @@
+[
+    {
+        "title" : "How to Pretend",
+        "artist" : "Lucy Bedroque",
+        "minutes" : 3.44,
+        "explicit" : true
+    }
+    {
+        "title" : "mashups aren't real music imagine making them",
+        "artist" : "xaev",
+        "minutes" : 2.39,
+        "explicit" : true
+    }
+    {
+        "title" : "Won't you hear my Symphony?",
+        "artist" : "DIGITAL DESCENDANT, Key After Key",
+        "minutes" : 7.40,
+        "explicit" : false
+    }
+    {
+        "title" : "sustain++;",
+        "artist" : "Mili",
+        "minutes" : 6.01,
+        "explicit" : false
+    }
+]
