@@ -76,3 +76,9 @@ playlist shhows 4 songs not 5
 
 
 */
+
+/* pickle ticket
+1. JSON.parse(x.responseText)
+2. team.players[2].position
+3. gave a 404 meaning that there was an error!!!!!!!!!!!!!!!!!!!!!!!!
+*/
