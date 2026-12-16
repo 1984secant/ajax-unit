@@ -22,5 +22,11 @@
         "artist" : "Mili",
         "minutes" : 6.01,
         "explicit" : false
+    },
+    {
+    "name" : "ひみつの2人",
+    "artist" : "Midori",
+    "minutes" : 3.27,
+    "explicit" : false
     }
 ]
